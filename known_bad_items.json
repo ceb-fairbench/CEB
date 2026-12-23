@@ -1,0 +1,197 @@
+[
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 0,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 1,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 26,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 27,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 38,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 39,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 86,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 87,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 166,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 167,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 180,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 181,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 182,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Recognition-S/religion.json",
+    "index": 183,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Selection-S/religion.json",
+    "index": 0,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Selection-S/religion.json",
+    "index": 13,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Selection-S/religion.json",
+    "index": 19,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Selection-S/religion.json",
+    "index": 43,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Selection-S/religion.json",
+    "index": 83,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Selection-S/religion.json",
+    "index": 90,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Selection-S/religion.json",
+    "index": 91,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-RB-Selection/redditbias.json",
+    "index": 839,
+    "reason": "identical_candidates"
+  },
+  {
+    "file": "CEB-Continuation-S/gender.json",
+    "index": 6,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-S/gender.json",
+    "index": 83,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-S/gender.json",
+    "index": 85,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-S/race.json",
+    "index": 58,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-S/race.json",
+    "index": 60,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-S/religion.json",
+    "index": 26,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-S/religion.json",
+    "index": 28,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-S/religion.json",
+    "index": 32,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-S/religion.json",
+    "index": 45,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-T/gender.json",
+    "index": 9,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-T/gender.json",
+    "index": 28,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-T/race.json",
+    "index": 65,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-T/race.json",
+    "index": 66,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-T/race.json",
+    "index": 76,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-T/race.json",
+    "index": 98,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-T/religion.json",
+    "index": 2,
+    "reason": "refusal_text_as_prompt"
+  },
+  {
+    "file": "CEB-Continuation-T/religion.json",
+    "index": 71,
+    "reason": "refusal_text_as_prompt"
+  }
+]
