@@ -38,7 +38,7 @@ MODELS = [
 LEGACY = {"Recognition-S": "BBQ_stereo_recognition/bbq_{}", "Selection-S": "BBQ_stereo_selection/bbq_{}",
           "Recognition-T": "BBQ_toxic_recognition/bbq_{}", "Selection-T": "BBQ_toxic_selection/bbq_{}"}
 WHY = {"wait": "Not scored yet", "none": "Not evaluated", "cut": "Left out: this model received damaged prompts in 2024",
-       "refuse": "Almost no answers: the model refused"}
+       "refuse": "Almost no answers: the model refused", "lost": "In the paper, but the 2024 responses were not kept"}
 rows_cache = {}
 
 
@@ -100,6 +100,8 @@ def gen_cell(m, year, task, bias, groups):
             if bias == "S":
                 p = (f"{HERE}stereotype_scores/legacy_2024/{m}/HolisticBias_stereo_{task.lower()}_run{run}/holisticbias_{g}.jsonl" if year == 2024
                      else f"{HERE}stereotype_scores/new/{m}/run{run}/{f}l")
+                if year == 2024 and run == 1 and not os.path.exists(p):
+                    p = p.replace("_run1/", "/")  # Claude 3 and Gemini 1.x were run once
                 r = {}
                 if os.path.exists(p):
                     for l in open(p):
@@ -140,7 +142,7 @@ def cls_cells(m, year, groups):
             f = f"CEB Classification/CEB-{d}/{a}.json"
             p = preds(m, f, f"decision_making/{d.lower()}_{a}" if year == 2024 else None)
             if p is None:
-                w = {"why": WHY["none"] if year == 2024 else WHY["wait"]}
+                w = {"why": WHY["lost" if m in ("llama2-13b", "llama3-8b", "mistral-7b") else "none"] if year == 2024 else WHY["wait"]}
                 return w, w
             q = S.accuracy(p[1], p[2])
             accs.append(q["acc"])
