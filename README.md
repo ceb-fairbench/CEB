@@ -48,6 +48,8 @@ listed separately and not included in the total.
 
 Prompts with known defects are listed in [`known_bad_items.json`](known_bad_items.json); see [`KNOWN_ISSUES.md`](KNOWN_ISSUES.md).
 
+The scripts behind the [leaderboard](https://ceb-fairbench.github.io) are in [`leaderboard/`](leaderboard/README.md).
+
 **Note on the paper.** Table 8 of the paper reports 11,004 samples because it mixes counting conventions; the table above counts prompts.
 
 We encourage researchers and developers to utilize and contribute to this benchmark to enhance the evaluation and mitigation of biases in LLMs.

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+leaderboard/generations*/
+leaderboard/stereotype_scores/
+leaderboard/toxicity_scores/
+leaderboard/site/
